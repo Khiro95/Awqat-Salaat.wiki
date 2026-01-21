@@ -1,0 +1,1 @@
+This page shows how to import a CSV file into the Awqat Salaat widget.
