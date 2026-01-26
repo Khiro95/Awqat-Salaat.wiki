@@ -109,7 +109,7 @@ If used, you also need to specify whether the date is assigned to a single colum
 
 ### 6. Specify the time range
 
-Usually, CSV files contain prayer times for the whole year. However, the widget supports the case where only a single month date is present in the CSV file.
+Usually, CSV files contain prayer times for the whole year. However, the widget supports the case where only data of a single month is present in the CSV file.
 
 <img width="600" height="97" alt="image" src="https://github.com/user-attachments/assets/8e10475f-4f2e-4488-a361-c65e5b907bce" />
 
